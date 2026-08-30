@@ -1,0 +1,1293 @@
+subinfo_fields:
+- name: subject_id
+  type: int
+  constraints:
+    min: 101
+    max: 999
+    digits: 3
+subinfo_mapping:
+  subject_id: 被试编号（3位数字）
+  Participant Information: 被试信息
+window:
+  size:
+  - 1280
+  - 800
+  units: pix
+  screen: 0
+  bg_color: white
+  fullscreen: false
+  monitor_width_cm: 35.5
+  monitor_distance_cm: 60
+task:
+  task_name: Garden-Path Self-Paced Reading Task
+  save_path: ./outputs/human
+  language: Chinese
+  voice_enabled: false
+  voice_name: zh-CN-YunyangNeural
+  total_blocks: 2
+  total_trials: 36
+  trial_per_block: 18
+  pairs_per_block: 6
+  fillers_per_block: 12
+  practice_ids:
+  - practice1
+  - practice2
+  conditions:
+  - ambiguous
+  - early_cued
+  - filler
+  condition_weights: null
+  key_list:
+  - space
+  - f
+  - j
+  continue_key: space
+  answer_keys:
+  - f
+  - j
+  yes_key: f
+  no_key: j
+  seed_mode: same_across_sub
+  overall_seed: 131031
+  response_mode: keyboard
+  hide_cursor: true
+  delta: 0.0
+  material_version: spr-zh-authored-1-unpretested
+  min_reading_rt_s: 0.1
+  region_left_px: -510
+  region_char_px: 32
+  region_gap_px: 18
+  mask_char: －
+  items:
+    p01_ambiguous:
+      pair_id: p01
+      kind: ambiguous
+      regions:
+      - 护士
+      - 昨天
+      - 照顾
+      - 的病人
+      - 已经
+      - 完全
+      - 康复。
+      slot_chars: &id001
+      - 2
+      - 2
+      - 3
+      - 3
+      - 2
+      - 2
+      - 3
+      question: 是护士照顾了病人吗？
+      correct_key: f
+      critical_region: 4
+      spillover_region: 5
+    p01_early_cued:
+      pair_id: p01
+      kind: early_cued
+      regions:
+      - 护士
+      - 昨天
+      - 所照顾
+      - 的病人
+      - 已经
+      - 完全
+      - 康复。
+      slot_chars: *id001
+      question: 是护士照顾了病人吗？
+      correct_key: f
+      critical_region: 4
+      spillover_region: 5
+    p02_ambiguous:
+      pair_id: p02
+      kind: ambiguous
+      regions:
+      - 老师
+      - 刚才
+      - 表扬
+      - 的学生
+      - 正在
+      - 认真
+      - 画画。
+      slot_chars: &id002
+      - 2
+      - 2
+      - 3
+      - 3
+      - 2
+      - 2
+      - 3
+      question: 是老师表扬了学生吗？
+      correct_key: f
+      critical_region: 4
+      spillover_region: 5
+    p02_early_cued:
+      pair_id: p02
+      kind: early_cued
+      regions:
+      - 老师
+      - 刚才
+      - 所表扬
+      - 的学生
+      - 正在
+      - 认真
+      - 画画。
+      slot_chars: *id002
+      question: 是老师表扬了学生吗？
+      correct_key: f
+      critical_region: 4
+      spillover_region: 5
+    p03_ambiguous:
+      pair_id: p03
+      kind: ambiguous
+      regions:
+      - 记者
+      - 昨天
+      - 采访
+      - 的演员
+      - 即将
+      - 前往
+      - 北京。
+      slot_chars: &id003
+      - 2
+      - 2
+      - 3
+      - 3
+      - 2
+      - 2
+      - 3
+      question: 是演员采访了记者吗？
+      correct_key: j
+      critical_region: 4
+      spillover_region: 5
+    p03_early_cued:
+      pair_id: p03
+      kind: early_cued
+      regions:
+      - 记者
+      - 昨天
+      - 所采访
+      - 的演员
+      - 即将
+      - 前往
+      - 北京。
+      slot_chars: *id003
+      question: 是演员采访了记者吗？
+      correct_key: j
+      critical_region: 4
+      spillover_region: 5
+    p04_ambiguous:
+      pair_id: p04
+      kind: ambiguous
+      regions:
+      - 教练
+      - 最近
+      - 指导
+      - 的队员
+      - 已经
+      - 顺利
+      - 晋级。
+      slot_chars: &id004
+      - 2
+      - 2
+      - 3
+      - 3
+      - 2
+      - 2
+      - 3
+      question: 是队员指导了教练吗？
+      correct_key: j
+      critical_region: 4
+      spillover_region: 5
+    p04_early_cued:
+      pair_id: p04
+      kind: early_cued
+      regions:
+      - 教练
+      - 最近
+      - 所指导
+      - 的队员
+      - 已经
+      - 顺利
+      - 晋级。
+      slot_chars: *id004
+      question: 是队员指导了教练吗？
+      correct_key: j
+      critical_region: 4
+      spillover_region: 5
+    p05_ambiguous:
+      pair_id: p05
+      kind: ambiguous
+      regions:
+      - 导演
+      - 上周
+      - 邀请
+      - 的歌手
+      - 今天
+      - 抵达
+      - 上海。
+      slot_chars: &id005
+      - 2
+      - 2
+      - 3
+      - 3
+      - 2
+      - 2
+      - 3
+      question: 是导演邀请了歌手吗？
+      correct_key: f
+      critical_region: 4
+      spillover_region: 5
+    p05_early_cued:
+      pair_id: p05
+      kind: early_cued
+      regions:
+      - 导演
+      - 上周
+      - 所邀请
+      - 的歌手
+      - 今天
+      - 抵达
+      - 上海。
+      slot_chars: *id005
+      question: 是导演邀请了歌手吗？
+      correct_key: f
+      critical_region: 4
+      spillover_region: 5
+    p06_ambiguous:
+      pair_id: p06
+      kind: ambiguous
+      regions:
+      - 警察
+      - 刚才
+      - 询问
+      - 的司机
+      - 仍在
+      - 路边
+      - 等候。
+      slot_chars: &id006
+      - 2
+      - 2
+      - 3
+      - 3
+      - 2
+      - 2
+      - 3
+      question: 司机仍在路边等候吗？
+      correct_key: f
+      critical_region: 4
+      spillover_region: 5
+    p06_early_cued:
+      pair_id: p06
+      kind: early_cued
+      regions:
+      - 警察
+      - 刚才
+      - 所询问
+      - 的司机
+      - 仍在
+      - 路边
+      - 等候。
+      slot_chars: *id006
+      question: 司机仍在路边等候吗？
+      correct_key: f
+      critical_region: 4
+      spillover_region: 5
+    p07_ambiguous:
+      pair_id: p07
+      kind: ambiguous
+      regions:
+      - 医生
+      - 昨天
+      - 检查
+      - 的孩子
+      - 今天
+      - 回到
+      - 学校。
+      slot_chars: &id007
+      - 2
+      - 2
+      - 3
+      - 3
+      - 2
+      - 2
+      - 3
+      question: 是孩子检查了医生吗？
+      correct_key: j
+      critical_region: 4
+      spillover_region: 5
+    p07_early_cued:
+      pair_id: p07
+      kind: early_cued
+      regions:
+      - 医生
+      - 昨天
+      - 所检查
+      - 的孩子
+      - 今天
+      - 回到
+      - 学校。
+      slot_chars: *id007
+      question: 是孩子检查了医生吗？
+      correct_key: j
+      critical_region: 4
+      spillover_region: 5
+    p08_ambiguous:
+      pair_id: p08
+      kind: ambiguous
+      regions:
+      - 店员
+      - 刚刚
+      - 帮助
+      - 的顾客
+      - 正在
+      - 门外
+      - 打车。
+      slot_chars: &id008
+      - 2
+      - 2
+      - 3
+      - 3
+      - 2
+      - 2
+      - 3
+      question: 顾客正在店里吃饭吗？
+      correct_key: j
+      critical_region: 4
+      spillover_region: 5
+    p08_early_cued:
+      pair_id: p08
+      kind: early_cued
+      regions:
+      - 店员
+      - 刚刚
+      - 所帮助
+      - 的顾客
+      - 正在
+      - 门外
+      - 打车。
+      slot_chars: *id008
+      question: 顾客正在店里吃饭吗？
+      correct_key: j
+      critical_region: 4
+      spillover_region: 5
+    p09_ambiguous:
+      pair_id: p09
+      kind: ambiguous
+      regions:
+      - 经理
+      - 上午
+      - 接待
+      - 的客户
+      - 已经
+      - 签好
+      - 合同。
+      slot_chars: &id009
+      - 2
+      - 2
+      - 3
+      - 3
+      - 2
+      - 2
+      - 3
+      question: 客户已经签好合同了吗？
+      correct_key: f
+      critical_region: 4
+      spillover_region: 5
+    p09_early_cued:
+      pair_id: p09
+      kind: early_cued
+      regions:
+      - 经理
+      - 上午
+      - 所接待
+      - 的客户
+      - 已经
+      - 签好
+      - 合同。
+      slot_chars: *id009
+      question: 客户已经签好合同了吗？
+      correct_key: f
+      critical_region: 4
+      spillover_region: 5
+    p10_ambiguous:
+      pair_id: p10
+      kind: ambiguous
+      regions:
+      - 妈妈
+      - 刚才
+      - 拥抱
+      - 的男孩
+      - 现在
+      - 露出
+      - 笑容。
+      slot_chars: &id010
+      - 2
+      - 2
+      - 3
+      - 3
+      - 2
+      - 2
+      - 3
+      question: 是妈妈拥抱了男孩吗？
+      correct_key: f
+      critical_region: 4
+      spillover_region: 5
+    p10_early_cued:
+      pair_id: p10
+      kind: early_cued
+      regions:
+      - 妈妈
+      - 刚才
+      - 所拥抱
+      - 的男孩
+      - 现在
+      - 露出
+      - 笑容。
+      slot_chars: *id010
+      question: 是妈妈拥抱了男孩吗？
+      correct_key: f
+      critical_region: 4
+      spillover_region: 5
+    p11_ambiguous:
+      pair_id: p11
+      kind: ambiguous
+      regions:
+      - 爷爷
+      - 每天
+      - 喂养
+      - 的小猫
+      - 常在
+      - 院里
+      - 玩耍。
+      slot_chars: &id011
+      - 2
+      - 2
+      - 3
+      - 3
+      - 2
+      - 2
+      - 3
+      question: 爷爷喂养的是小狗吗？
+      correct_key: j
+      critical_region: 4
+      spillover_region: 5
+    p11_early_cued:
+      pair_id: p11
+      kind: early_cued
+      regions:
+      - 爷爷
+      - 每天
+      - 所喂养
+      - 的小猫
+      - 常在
+      - 院里
+      - 玩耍。
+      slot_chars: *id011
+      question: 爷爷喂养的是小狗吗？
+      correct_key: j
+      critical_region: 4
+      spillover_region: 5
+    p12_ambiguous:
+      pair_id: p12
+      kind: ambiguous
+      regions:
+      - 邻居
+      - 昨晚
+      - 寻找
+      - 的小狗
+      - 已经
+      - 平安
+      - 回家。
+      slot_chars: &id012
+      - 2
+      - 2
+      - 3
+      - 3
+      - 2
+      - 2
+      - 3
+      question: 小狗仍然没有回家吗？
+      correct_key: j
+      critical_region: 4
+      spillover_region: 5
+    p12_early_cued:
+      pair_id: p12
+      kind: early_cued
+      regions:
+      - 邻居
+      - 昨晚
+      - 所寻找
+      - 的小狗
+      - 已经
+      - 平安
+      - 回家。
+      slot_chars: *id012
+      question: 小狗仍然没有回家吗？
+      correct_key: j
+      critical_region: 4
+      spillover_region: 5
+    f01:
+      pair_id: f01
+      kind: filler
+      regions:
+      - 工人
+      - 清晨
+      - 来到
+      - 车间
+      - 开始
+      - 维修
+      - 机器。
+      slot_chars:
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 3
+      question: 工人来到车间了吗？
+      correct_key: f
+      critical_region: null
+      spillover_region: null
+    f02:
+      pair_id: f02
+      kind: filler
+      regions:
+      - 姐姐
+      - 今天
+      - 带着
+      - 雨伞
+      - 独自
+      - 走向
+      - 车站。
+      slot_chars:
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 3
+      question: 姐姐今天没带雨伞吗？
+      correct_key: j
+      critical_region: null
+      spillover_region: null
+    f03:
+      pair_id: f03
+      kind: filler
+      regions:
+      - 游客
+      - 午后
+      - 走进
+      - 公园
+      - 坐在
+      - 湖边
+      - 休息。
+      slot_chars:
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 3
+      question: 游客在湖边休息吗？
+      correct_key: f
+      critical_region: null
+      spillover_region: null
+    f04:
+      pair_id: f04
+      kind: filler
+      regions:
+      - 奶奶
+      - 早上
+      - 买了
+      - 青菜
+      - 准备
+      - 回家
+      - 做饭。
+      slot_chars:
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 3
+      question: 奶奶买了牛奶吗？
+      correct_key: j
+      critical_region: null
+      spillover_region: null
+    f05:
+      pair_id: f05
+      kind: filler
+      regions:
+      - 弟弟
+      - 放学
+      - 拿着
+      - 足球
+      - 跑到
+      - 楼下
+      - 玩耍。
+      slot_chars:
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 3
+      question: 弟弟拿着足球吗？
+      correct_key: f
+      critical_region: null
+      spillover_region: null
+    f06:
+      pair_id: f06
+      kind: filler
+      regions:
+      - 邮差
+      - 上午
+      - 骑着
+      - 单车
+      - 来到
+      - 门口
+      - 送信。
+      slot_chars:
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 3
+      question: 邮差是开车送信的吗？
+      correct_key: j
+      critical_region: null
+      spillover_region: null
+    f07:
+      pair_id: f07
+      kind: filler
+      regions:
+      - 画家
+      - 周末
+      - 坐在
+      - 窗边
+      - 仔细
+      - 描绘
+      - 花瓶。
+      slot_chars:
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 3
+      question: 画家正在画花瓶吗？
+      correct_key: f
+      critical_region: null
+      spillover_region: null
+    f08:
+      pair_id: f08
+      kind: filler
+      regions:
+      - 厨师
+      - 中午
+      - 打开
+      - 冰箱
+      - 取出
+      - 新鲜
+      - 蔬菜。
+      slot_chars:
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 3
+      question: 厨师取出的是面包吗？
+      correct_key: j
+      critical_region: null
+      spillover_region: null
+    f09:
+      pair_id: f09
+      kind: filler
+      regions:
+      - 叔叔
+      - 昨晚
+      - 关好
+      - 门窗
+      - 然后
+      - 上床
+      - 睡觉。
+      slot_chars:
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 3
+      question: 叔叔睡前关好门窗了吗？
+      correct_key: f
+      critical_region: null
+      spillover_region: null
+    f10:
+      pair_id: f10
+      kind: filler
+      regions:
+      - 哥哥
+      - 今天
+      - 忘带
+      - 钥匙
+      - 只好
+      - 回去
+      - 寻找。
+      slot_chars:
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 3
+      question: 哥哥带好了钥匙吗？
+      correct_key: j
+      critical_region: null
+      spillover_region: null
+    f11:
+      pair_id: f11
+      kind: filler
+      regions:
+      - 同学
+      - 课间
+      - 来到
+      - 操场
+      - 一起
+      - 练习
+      - 跳绳。
+      slot_chars:
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 3
+      question: 同学们在操场跳绳吗？
+      correct_key: f
+      critical_region: null
+      spillover_region: null
+    f12:
+      pair_id: f12
+      kind: filler
+      regions:
+      - 农民
+      - 春天
+      - 走进
+      - 田里
+      - 开始
+      - 播种
+      - 玉米。
+      slot_chars:
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 3
+      question: 农民种的是小麦吗？
+      correct_key: j
+      critical_region: null
+      spillover_region: null
+    f13:
+      pair_id: f13
+      kind: filler
+      regions:
+      - 爸爸
+      - 周日
+      - 带着
+      - 相机
+      - 登上
+      - 山顶
+      - 拍照。
+      slot_chars:
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 3
+      question: 爸爸带着相机吗？
+      correct_key: f
+      critical_region: null
+      spillover_region: null
+    f14:
+      pair_id: f14
+      kind: filler
+      regions:
+      - 阿姨
+      - 傍晚
+      - 关上
+      - 店门
+      - 然后
+      - 乘车
+      - 回家。
+      slot_chars:
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 3
+      question: 阿姨傍晚开了店门吗？
+      correct_key: j
+      critical_region: null
+      spillover_region: null
+    f15:
+      pair_id: f15
+      kind: filler
+      regions:
+      - 男孩
+      - 早上
+      - 喝完
+      - 牛奶
+      - 背着
+      - 书包
+      - 出门。
+      slot_chars:
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 3
+      question: 男孩早上喝了牛奶吗？
+      correct_key: f
+      critical_region: null
+      spillover_region: null
+    f16:
+      pair_id: f16
+      kind: filler
+      regions:
+      - 女孩
+      - 晚上
+      - 坐在
+      - 床边
+      - 安静
+      - 阅读
+      - 故事。
+      slot_chars:
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 3
+      question: 女孩正在大声唱歌吗？
+      correct_key: j
+      critical_region: null
+      spillover_region: null
+    f17:
+      pair_id: f17
+      kind: filler
+      regions:
+      - 学生
+      - 考试
+      - 结束
+      - 以后
+      - 一起
+      - 讨论
+      - 答案。
+      slot_chars:
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 3
+      question: 学生考试后讨论答案吗？
+      correct_key: f
+      critical_region: null
+      spillover_region: null
+    f18:
+      pair_id: f18
+      kind: filler
+      regions:
+      - 司机
+      - 发现
+      - 前方
+      - 堵车
+      - 决定
+      - 绕道
+      - 行驶。
+      slot_chars:
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 3
+      question: 前方道路很畅通吗？
+      correct_key: j
+      critical_region: null
+      spillover_region: null
+    f19:
+      pair_id: f19
+      kind: filler
+      regions:
+      - 朋友
+      - 昨天
+      - 送来
+      - 鲜花
+      - 放在
+      - 客厅
+      - 桌上。
+      slot_chars:
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 3
+      question: 鲜花放在桌上吗？
+      correct_key: f
+      critical_region: null
+      spillover_region: null
+    f20:
+      pair_id: f20
+      kind: filler
+      regions:
+      - 小鸟
+      - 清早
+      - 停在
+      - 树上
+      - 轻轻
+      - 梳理
+      - 羽毛。
+      slot_chars:
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 3
+      question: 小鸟停在屋里吗？
+      correct_key: j
+      critical_region: null
+      spillover_region: null
+    f21:
+      pair_id: f21
+      kind: filler
+      regions:
+      - 孩子
+      - 午饭
+      - 以后
+      - 收好
+      - 玩具
+      - 开始
+      - 午睡。
+      slot_chars:
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 3
+      question: 孩子收好了玩具吗？
+      correct_key: f
+      critical_region: null
+      spillover_region: null
+    f22:
+      pair_id: f22
+      kind: filler
+      regions:
+      - 妹妹
+      - 周末
+      - 去了
+      - 书店
+      - 挑选
+      - 新的
+      - 小说。
+      slot_chars:
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 3
+      question: 妹妹去的是药店吗？
+      correct_key: j
+      critical_region: null
+      spillover_region: null
+    f23:
+      pair_id: f23
+      kind: filler
+      regions:
+      - 爷爷
+      - 饭后
+      - 拿起
+      - 报纸
+      - 坐到
+      - 阳台
+      - 阅读。
+      slot_chars:
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 3
+      question: 爷爷在阳台看报纸吗？
+      correct_key: f
+      critical_region: null
+      spillover_region: null
+    f24:
+      pair_id: f24
+      kind: filler
+      regions:
+      - 朋友
+      - 雨天
+      - 留在
+      - 家里
+      - 没有
+      - 出门
+      - 散步。
+      slot_chars:
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 3
+      question: 朋友出门散步了吗？
+      correct_key: j
+      critical_region: null
+      spillover_region: null
+    practice1:
+      pair_id: practice1
+      kind: practice
+      regions:
+      - 小明
+      - 今天
+      - 带着
+      - 水杯
+      - 走进
+      - 学校
+      - 教室。
+      slot_chars:
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 3
+      question: 小明带了水杯吗？
+      correct_key: f
+      critical_region: null
+      spillover_region: null
+    practice2:
+      pair_id: practice2
+      kind: practice
+      regions:
+      - 小红
+      - 午后
+      - 坐在
+      - 窗边
+      - 开始
+      - 认真
+      - 读书。
+      slot_chars:
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 2
+      - 3
+      question: 小红在操场跑步吗？
+      correct_key: j
+      critical_region: null
+      spillover_region: null
+timing:
+  reading_duration: 10.0
+  comprehension_duration: 10.0
+  feedback_duration: 0.8
+  iti_duration: 0.3
+stimuli:
+  instruction:
+    type: text
+    font: SimHei
+    text: '自定步速阅读
+
+
+      每句话先显示短横线。按空格显示第一段。
+
+      每读完一段，再按一次空格显示下一段。
+
+      之前的文字会重新隐藏，不能回看。请自然阅读、理解整句。
+
+      每段最多10秒，不必抢按，也不要一直按住空格。
+
+
+      读完后回答理解题：F表示“是”，J表示“否”。
+
+      理解题最多10秒；随后会显示回答是否正确。
+
+      阅读超时会跳过本句。每句开始前和每组之间可以休息。
+
+      先做2句练习，再完成两组阅读。
+
+
+      按空格开始练习。'
+    color: black
+    height: 23
+    wrapWidth: 1050
+    pos:
+    - 0
+    - 0
+  region:
+    type: text
+    font: SimHei
+    text: '{text}'
+    color: black
+    height: 30
+    wrapWidth: 250
+    pos:
+    - 0
+    - 0
+  ready_hint:
+    type: text
+    font: SimHei
+    text: 准备好后按空格，逐段阅读下一句。
+    color: black
+    height: 21
+    wrapWidth: 1050
+    pos:
+    - 0
+    - -100
+  question:
+    type: text
+    font: SimHei
+    text: '{question}'
+    color: black
+    height: 26
+    wrapWidth: 1050
+    pos:
+    - 0
+    - 70
+  correct:
+    type: text
+    font: SimHei
+    text: 回答正确。
+    color: black
+    height: 26
+    wrapWidth: 1050
+    pos:
+    - 0
+    - 0
+  incorrect:
+    type: text
+    font: SimHei
+    text: 回答有误。
+    color: black
+    height: 26
+    wrapWidth: 1050
+    pos:
+    - 0
+    - 0
+  missing:
+    type: text
+    font: SimHei
+    text: 未作答。
+    color: black
+    height: 26
+    wrapWidth: 1050
+    pos:
+    - 0
+    - 0
+  reading_timeout:
+    type: text
+    font: SimHei
+    text: 本句阅读超时。
+    color: black
+    height: 26
+    wrapWidth: 1050
+    pos:
+    - 0
+    - 0
+  blank:
+    type: text
+    font: SimHei
+    text: ''
+    color: black
+    height: 26
+    wrapWidth: 1050
+    pos:
+    - 0
+    - 0
+  block_notice:
+    type: text
+    font: SimHei
+    text: '第 {block_number} 组
+
+
+      准备好后按空格开始。'
+    color: black
+    height: 26
+    wrapWidth: 1050
+    pos:
+    - 0
+    - 0
+  good_bye:
+    type: text
+    font: SimHei
+    text: '阅读任务完成，谢谢参与。
+
+
+      本任务使用未经预测试的新编材料，没有个人能力常模。
+
+      按空格结束并保存。'
+    color: black
+    height: 24
+    wrapWidth: 1050
+    pos:
+    - 0
+    - 0
+triggers:
+  map:
+    experiment_start: 1
+    experiment_end: 99
+    ready_onset: 10
+    ready_response: 11
+    region_onset: 20
+    region_response: 21
+    region_timeout: 29
+    comprehension_onset: 40
+    comprehension_yes: 41
+    comprehension_no: 42
+    comprehension_timeout: 49
+    feedback_onset: 50
+    iti_onset: 60
+  driver:
+    type: mock
+  policy:
+    strict: false
+  timing:
+    post_delay_s: 0.0

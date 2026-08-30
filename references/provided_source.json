@@ -1,0 +1,25 @@
+{
+  "id": "J1982",
+  "title": "Paradigms and processes in reading comprehension",
+  "authors": [],
+  "year": 1982,
+  "journal": "Journal of Experimental Psychology: General",
+  "doi_or_url": "https://pubmed.ncbi.nlm.nih.gov/6213735/",
+  "citation_count": 0,
+  "is_high_impact": false,
+  "open_access": false,
+  "used_for": [
+    "primary_protocol_source",
+    "task_workflow",
+    "stimulus_specification",
+    "timing_parameters"
+  ],
+  "parameter_bindings": {},
+  "notes": "User supplied primary; public abstract read, citation count unmeasured (registration0 is placeholder).",
+  "source_kind": "url",
+  "source_locator": "https://pubmed.ncbi.nlm.nih.gov/6213735/",
+  "attachments": {
+    "paper_pdf": null,
+    "methods_path": null
+  }
+}

@@ -1,0 +1,44 @@
+task_id: T000131
+generated_at: '2026-08-31'
+selection_policy: provided_source_plus_supporting_literature
+citation_threshold: 100
+papers:
+- id: J1982
+  title: Paradigms and processes in reading comprehension
+  year: 1982
+  journal: 'Journal of Experimental Psychology: General'
+  doi_or_url: https://pubmed.ncbi.nlm.nih.gov/6213735/
+  citation_count: null
+  open_access: false
+  is_high_impact: true
+  used_for:
+  - provided_primary
+  - moving_window
+  notes: Public abstract read; full paper not inspected. Citation count unmeasured.
+- id: F1982
+  title: 'Making and correcting errors during sentence comprehension: Eye movements
+    in the analysis of structurally ambiguous sentences'
+  year: 1982
+  journal: Cognitive Psychology
+  doi_or_url: https://doi.org/10.1016/0010-0285(82)90008-1
+  citation_count: null
+  open_access: false
+  is_high_impact: true
+  used_for:
+  - provided_primary
+  - syntactic_ambiguity
+  notes: Publisher abstract read. Eye movement source is conceptual support only;
+    no keypress equivalence.
+- id: H2009
+  title: 'Context influences structure generation: Evidence from Chinese'
+  year: 2009
+  journal: Author manuscript
+  doi_or_url: https://www.colinphillips.net/wp-content/uploads/2014/08/hsu-hurewitz-phillips2009.pdf
+  citation_count: null
+  open_access: true
+  is_high_impact: false
+  used_for:
+  - Mandarin_suo_control
+  - Exp1b_methods
+  notes: Author-hosted full manuscript pp13–16 read. Publication venue unverified;
+    no invented DOI. Citation count unmeasured.

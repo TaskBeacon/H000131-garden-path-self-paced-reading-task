@@ -1,0 +1,17 @@
+
+ RUN  v4.0.18 E:/Taskbeacon/psyflow-web-task131
+
+ ✓ tests/unit/stim-bank.test.ts (2 tests) 4ms
+ ✓ tests/unit/block-unit.test.ts (3 tests) 12ms
+ ✓ tests/unit/reducer.test.ts (4 tests) 9ms
+ ✓ tests/unit/configured-text-wrap.test.ts (1 test) 92ms
+ ✓ tests/unit/monotonic-clock.test.ts (2 tests) 77ms
+ ✓ tests/unit/stage-plugin.test.ts (6 tests) 277ms
+ ✓ ../H000131-garden-path-self-paced-reading-task/tests/parity.test.ts (6 tests) 121ms
+ ✓ tests/unit/task-settings.test.ts (2 tests) 4ms
+
+ Test Files  8 passed (8)
+      Tests  26 passed (26)
+   Start at  07:01:00
+   Duration  3.45s (transform 1.12s, setup 0ms, import 2.56s, tests 597ms, environment 12.08s)
+

@@ -1,0 +1,19 @@
+id: H000131
+slug: garden-path-self-paced-reading-task
+title: Garden-Path Self-Paced Reading Task
+acquisition: behavior
+variant: html
+license: MIT
+language: Chinese
+canonical: false
+paired_task: T000131-garden-path-self-paced-reading-task
+cognitive_domain: [language, syntactic-reanalysis]
+maturity: smoke_tested
+version:
+  release_tag: v0.1.0
+contracts:
+  taps: v0.2.0
+runtime:
+  profile: web
+  entrypoint: main.ts
+maintainer: [TaskBeacon]

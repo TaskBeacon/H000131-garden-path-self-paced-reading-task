@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "assertions": 1191,
+  "identity": "synthetic131",
+  "reduced_json_rows": 38,
+  "reduced_csv_rows": 38,
+  "raw_rows": 422,
+  "conditions": {
+    "practice": 2,
+    "ambiguous": 6,
+    "filler": 24,
+    "early_cued": 6
+  },
+  "feedback": {
+    "correct": 19,
+    "incorrect": 19
+  },
+  "console_errors": [],
+  "tool_interruption": "One30s automation batch timed out and reset tool bindings; recovered same existing tab. All38trials completed without trial timeouts; no rerun/fabricated exports.",
+  "screenshots_reviewed": [
+    "browser-instruction.png",
+    "browser-critical.png",
+    "browser-early-cue.png",
+    "browser-correct.png",
+    "browser-incorrect.png",
+    "browser-completed.png"
+  ],
+  "exports": {
+    "browser-reduced.json": {
+      "sha256": "9285b471cfe2348193a6ad21d476f8422b2c3eae65696b0429df94e4ae1eb04c",
+      "bytes": 1024953,
+      "source": "Real end-screen button download from C:/Users/frued/Downloads"
+    },
+    "browser-reduced.csv": {
+      "sha256": "f3f0b37e228f5067309d08a552ebd3da70b673cc16752c477afd3168ab3a7ddd",
+      "bytes": 185600,
+      "source": "Real end-screen button download from C:/Users/frued/Downloads"
+    },
+    "browser-raw.jsonl": {
+      "sha256": "eb9b70b87d60fdbcde483af9705f3619eb07d52f7818002006937a6748e141c9",
+      "bytes": 620673,
+      "source": "Real end-screen button download from C:/Users/frued/Downloads"
+    }
+  },
+  "limitations": [
+    "Synthetic all-F comprehension responses intentionally create19correct/19incorrect; no empirical reading result.",
+    "Defaultsynthetic_fixture=false indicates ordinarybrowsermode only.",
+    "Per-stage softwaretiming, no hardware calibration or eyemovements."
+  ]
+}

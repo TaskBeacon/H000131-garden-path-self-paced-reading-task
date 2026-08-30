@@ -1,0 +1,834 @@
+{
+  "schedules": {
+    "101": [
+      "f05",
+      "f10",
+      "p06_early_cued",
+      "p05_ambiguous",
+      "f12",
+      "f02",
+      "p03_ambiguous",
+      "f04",
+      "f07",
+      "f06",
+      "f11",
+      "f08",
+      "f09",
+      "f01",
+      "p02_early_cued",
+      "f03",
+      "p01_ambiguous",
+      "p04_early_cued",
+      "f21",
+      "p08_early_cued",
+      "f20",
+      "f13",
+      "f16",
+      "f18",
+      "f14",
+      "f19",
+      "p11_ambiguous",
+      "f15",
+      "p07_ambiguous",
+      "p12_early_cued",
+      "f17",
+      "f24",
+      "p09_ambiguous",
+      "f22",
+      "p10_early_cued",
+      "f23"
+    ],
+    "102": [
+      "f09",
+      "p02_ambiguous",
+      "f08",
+      "f01",
+      "f04",
+      "f06",
+      "f02",
+      "f07",
+      "p05_early_cued",
+      "f03",
+      "p01_early_cued",
+      "p06_ambiguous",
+      "f05",
+      "f12",
+      "p03_early_cued",
+      "f10",
+      "p04_ambiguous",
+      "f11",
+      "f14",
+      "f16",
+      "f18",
+      "p11_early_cued",
+      "f13",
+      "f19",
+      "p12_ambiguous",
+      "p08_ambiguous",
+      "f17",
+      "f23",
+      "p07_early_cued",
+      "f20",
+      "f22",
+      "p10_ambiguous",
+      "p09_early_cued",
+      "f15",
+      "f21",
+      "f24"
+    ],
+    "131": [
+      "p01_ambiguous",
+      "f08",
+      "p06_early_cued",
+      "f11",
+      "f10",
+      "f05",
+      "p04_early_cued",
+      "f06",
+      "f03",
+      "p02_early_cued",
+      "f12",
+      "f07",
+      "f04",
+      "f09",
+      "f01",
+      "f02",
+      "p03_ambiguous",
+      "p05_ambiguous",
+      "p07_ambiguous",
+      "f18",
+      "p12_early_cued",
+      "f13",
+      "p08_early_cued",
+      "f24",
+      "f17",
+      "f20",
+      "f21",
+      "p10_early_cued",
+      "p11_ambiguous",
+      "f14",
+      "f15",
+      "f23",
+      "p09_ambiguous",
+      "f16",
+      "f22",
+      "f19"
+    ],
+    "132": [
+      "p01_early_cued",
+      "f06",
+      "p06_ambiguous",
+      "f01",
+      "p02_ambiguous",
+      "f12",
+      "f05",
+      "f08",
+      "f09",
+      "p04_ambiguous",
+      "p05_early_cued",
+      "f02",
+      "f03",
+      "f11",
+      "p03_early_cued",
+      "f04",
+      "f10",
+      "f07",
+      "p09_early_cued",
+      "f23",
+      "p07_early_cued",
+      "f13",
+      "p10_ambiguous",
+      "f15",
+      "f20",
+      "f16",
+      "f22",
+      "f19",
+      "p11_early_cued",
+      "f21",
+      "f17",
+      "f14",
+      "f24",
+      "p08_ambiguous",
+      "p12_ambiguous",
+      "f18"
+    ],
+    "999": [
+      "f12",
+      "f06",
+      "f10",
+      "p02_early_cued",
+      "f02",
+      "f09",
+      "p05_ambiguous",
+      "f08",
+      "f03",
+      "f04",
+      "p04_early_cued",
+      "f01",
+      "f07",
+      "p01_ambiguous",
+      "f05",
+      "p03_ambiguous",
+      "f11",
+      "p06_early_cued",
+      "p09_ambiguous",
+      "f13",
+      "f15",
+      "p11_ambiguous",
+      "f17",
+      "p08_early_cued",
+      "p12_early_cued",
+      "f21",
+      "f19",
+      "f20",
+      "f18",
+      "f22",
+      "f16",
+      "p10_early_cued",
+      "f24",
+      "p07_ambiguous",
+      "f14",
+      "f23"
+    ]
+  },
+  "cases": [
+    {
+      "key": "p01_ambiguous",
+      "reading_rts": [
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3
+      ],
+      "complete": true,
+      "response": "f",
+      "question_rt": 0.5,
+      "expected": {
+        "reading_completed": true,
+        "reading_timeout": false,
+        "reading_fast_flag": false,
+        "reading_region_count": 7,
+        "comprehension_presented": true,
+        "comprehension_response": "f",
+        "comprehension_rt_s": 0.5,
+        "comprehension_missing": false,
+        "comprehension_correct": 1,
+        "critical_rt_s": 0.3,
+        "spillover_rt_s": 0.3,
+        "analysis_eligible": true,
+        "feedback_id": "correct"
+      }
+    },
+    {
+      "key": "p01_early_cued",
+      "reading_rts": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2
+      ],
+      "complete": true,
+      "response": "f",
+      "question_rt": 0.5,
+      "expected": {
+        "reading_completed": true,
+        "reading_timeout": false,
+        "reading_fast_flag": false,
+        "reading_region_count": 7,
+        "comprehension_presented": true,
+        "comprehension_response": "f",
+        "comprehension_rt_s": 0.5,
+        "comprehension_missing": false,
+        "comprehension_correct": 1,
+        "critical_rt_s": 0.2,
+        "spillover_rt_s": 0.2,
+        "analysis_eligible": true,
+        "feedback_id": "correct"
+      }
+    },
+    {
+      "key": "p01_ambiguous",
+      "reading_rts": [
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3
+      ],
+      "complete": true,
+      "response": "j",
+      "question_rt": 0.5,
+      "expected": {
+        "reading_completed": true,
+        "reading_timeout": false,
+        "reading_fast_flag": false,
+        "reading_region_count": 7,
+        "comprehension_presented": true,
+        "comprehension_response": "j",
+        "comprehension_rt_s": 0.5,
+        "comprehension_missing": false,
+        "comprehension_correct": 0,
+        "critical_rt_s": 0.3,
+        "spillover_rt_s": 0.3,
+        "analysis_eligible": false,
+        "feedback_id": "incorrect"
+      }
+    },
+    {
+      "key": "p01_ambiguous",
+      "reading_rts": [
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3
+      ],
+      "complete": true,
+      "response": null,
+      "question_rt": null,
+      "expected": {
+        "reading_completed": true,
+        "reading_timeout": false,
+        "reading_fast_flag": false,
+        "reading_region_count": 7,
+        "comprehension_presented": true,
+        "comprehension_response": null,
+        "comprehension_rt_s": null,
+        "comprehension_missing": true,
+        "comprehension_correct": 0,
+        "critical_rt_s": 0.3,
+        "spillover_rt_s": 0.3,
+        "analysis_eligible": false,
+        "feedback_id": "missing"
+      }
+    },
+    {
+      "key": "p01_ambiguous",
+      "reading_rts": [
+        0.2,
+        0.2,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "complete": false,
+      "response": null,
+      "question_rt": null,
+      "expected": {
+        "reading_completed": false,
+        "reading_timeout": true,
+        "reading_fast_flag": false,
+        "reading_region_count": 2,
+        "comprehension_presented": false,
+        "comprehension_response": null,
+        "comprehension_rt_s": null,
+        "comprehension_missing": false,
+        "comprehension_correct": 0,
+        "critical_rt_s": null,
+        "spillover_rt_s": null,
+        "analysis_eligible": false,
+        "feedback_id": "reading_timeout"
+      }
+    },
+    {
+      "key": "p01_ambiguous",
+      "reading_rts": [
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05
+      ],
+      "complete": true,
+      "response": "f",
+      "question_rt": 0.5,
+      "expected": {
+        "reading_completed": true,
+        "reading_timeout": false,
+        "reading_fast_flag": true,
+        "reading_region_count": 7,
+        "comprehension_presented": true,
+        "comprehension_response": "f",
+        "comprehension_rt_s": 0.5,
+        "comprehension_missing": false,
+        "comprehension_correct": 1,
+        "critical_rt_s": 0.05,
+        "spillover_rt_s": 0.05,
+        "analysis_eligible": false,
+        "feedback_id": "correct"
+      }
+    },
+    {
+      "key": "f01",
+      "reading_rts": [
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3
+      ],
+      "complete": true,
+      "response": "f",
+      "question_rt": 0.5,
+      "expected": {
+        "reading_completed": true,
+        "reading_timeout": false,
+        "reading_fast_flag": false,
+        "reading_region_count": 7,
+        "comprehension_presented": true,
+        "comprehension_response": "f",
+        "comprehension_rt_s": 0.5,
+        "comprehension_missing": false,
+        "comprehension_correct": 1,
+        "critical_rt_s": null,
+        "spillover_rt_s": null,
+        "analysis_eligible": false,
+        "feedback_id": "correct"
+      }
+    }
+  ],
+  "windows": [
+    [
+      {
+        "text": "－－",
+        "pos": [
+          -478.0,
+          0
+        ]
+      },
+      {
+        "text": "－－",
+        "pos": [
+          -396.0,
+          0
+        ]
+      },
+      {
+        "text": "－－",
+        "pos": [
+          -298.0,
+          0
+        ]
+      },
+      {
+        "text": "－－－",
+        "pos": [
+          -184.0,
+          0
+        ]
+      },
+      {
+        "text": "－－",
+        "pos": [
+          -86.0,
+          0
+        ]
+      },
+      {
+        "text": "－－",
+        "pos": [
+          -4.0,
+          0
+        ]
+      },
+      {
+        "text": "－－－",
+        "pos": [
+          94.0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "text": "护士",
+        "pos": [
+          -478.0,
+          0
+        ]
+      },
+      {
+        "text": "－－",
+        "pos": [
+          -396.0,
+          0
+        ]
+      },
+      {
+        "text": "－－",
+        "pos": [
+          -298.0,
+          0
+        ]
+      },
+      {
+        "text": "－－－",
+        "pos": [
+          -184.0,
+          0
+        ]
+      },
+      {
+        "text": "－－",
+        "pos": [
+          -86.0,
+          0
+        ]
+      },
+      {
+        "text": "－－",
+        "pos": [
+          -4.0,
+          0
+        ]
+      },
+      {
+        "text": "－－－",
+        "pos": [
+          94.0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "text": "－－",
+        "pos": [
+          -478.0,
+          0
+        ]
+      },
+      {
+        "text": "昨天",
+        "pos": [
+          -396.0,
+          0
+        ]
+      },
+      {
+        "text": "－－",
+        "pos": [
+          -298.0,
+          0
+        ]
+      },
+      {
+        "text": "－－－",
+        "pos": [
+          -184.0,
+          0
+        ]
+      },
+      {
+        "text": "－－",
+        "pos": [
+          -86.0,
+          0
+        ]
+      },
+      {
+        "text": "－－",
+        "pos": [
+          -4.0,
+          0
+        ]
+      },
+      {
+        "text": "－－－",
+        "pos": [
+          94.0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "text": "－－",
+        "pos": [
+          -478.0,
+          0
+        ]
+      },
+      {
+        "text": "－－",
+        "pos": [
+          -396.0,
+          0
+        ]
+      },
+      {
+        "text": "照顾",
+        "pos": [
+          -298.0,
+          0
+        ]
+      },
+      {
+        "text": "－－－",
+        "pos": [
+          -184.0,
+          0
+        ]
+      },
+      {
+        "text": "－－",
+        "pos": [
+          -86.0,
+          0
+        ]
+      },
+      {
+        "text": "－－",
+        "pos": [
+          -4.0,
+          0
+        ]
+      },
+      {
+        "text": "－－－",
+        "pos": [
+          94.0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "text": "－－",
+        "pos": [
+          -478.0,
+          0
+        ]
+      },
+      {
+        "text": "－－",
+        "pos": [
+          -396.0,
+          0
+        ]
+      },
+      {
+        "text": "－－",
+        "pos": [
+          -298.0,
+          0
+        ]
+      },
+      {
+        "text": "的病人",
+        "pos": [
+          -184.0,
+          0
+        ]
+      },
+      {
+        "text": "－－",
+        "pos": [
+          -86.0,
+          0
+        ]
+      },
+      {
+        "text": "－－",
+        "pos": [
+          -4.0,
+          0
+        ]
+      },
+      {
+        "text": "－－－",
+        "pos": [
+          94.0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "text": "－－",
+        "pos": [
+          -478.0,
+          0
+        ]
+      },
+      {
+        "text": "－－",
+        "pos": [
+          -396.0,
+          0
+        ]
+      },
+      {
+        "text": "－－",
+        "pos": [
+          -298.0,
+          0
+        ]
+      },
+      {
+        "text": "－－－",
+        "pos": [
+          -184.0,
+          0
+        ]
+      },
+      {
+        "text": "已经",
+        "pos": [
+          -86.0,
+          0
+        ]
+      },
+      {
+        "text": "－－",
+        "pos": [
+          -4.0,
+          0
+        ]
+      },
+      {
+        "text": "－－－",
+        "pos": [
+          94.0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "text": "－－",
+        "pos": [
+          -478.0,
+          0
+        ]
+      },
+      {
+        "text": "－－",
+        "pos": [
+          -396.0,
+          0
+        ]
+      },
+      {
+        "text": "－－",
+        "pos": [
+          -298.0,
+          0
+        ]
+      },
+      {
+        "text": "－－－",
+        "pos": [
+          -184.0,
+          0
+        ]
+      },
+      {
+        "text": "－－",
+        "pos": [
+          -86.0,
+          0
+        ]
+      },
+      {
+        "text": "完全",
+        "pos": [
+          -4.0,
+          0
+        ]
+      },
+      {
+        "text": "－－－",
+        "pos": [
+          94.0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "text": "－－",
+        "pos": [
+          -478.0,
+          0
+        ]
+      },
+      {
+        "text": "－－",
+        "pos": [
+          -396.0,
+          0
+        ]
+      },
+      {
+        "text": "－－",
+        "pos": [
+          -298.0,
+          0
+        ]
+      },
+      {
+        "text": "－－－",
+        "pos": [
+          -184.0,
+          0
+        ]
+      },
+      {
+        "text": "－－",
+        "pos": [
+          -86.0,
+          0
+        ]
+      },
+      {
+        "text": "－－",
+        "pos": [
+          -4.0,
+          0
+        ]
+      },
+      {
+        "text": "康复。",
+        "pos": [
+          94.0,
+          0
+        ]
+      }
+    ]
+  ],
+  "summary": {
+    "n_trials": 7,
+    "comprehension_accuracy": 0.5714285714285714,
+    "measurement": "software keypress reading time; not eye movements",
+    "material_pretested": false,
+    "ambiguous": {
+      "n": 1,
+      "critical_rt_s": 0.3,
+      "spillover_rt_s": 0.3
+    },
+    "early_cued": {
+      "n": 1,
+      "critical_rt_s": 0.2,
+      "spillover_rt_s": 0.2
+    },
+    "ambiguous_minus_early_cued_critical_rt_s": 0.09999999999999998,
+    "ambiguous_minus_early_cued_spillover_rt_s": 0.09999999999999998
+  }
+}
