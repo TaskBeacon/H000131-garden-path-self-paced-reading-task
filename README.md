@@ -7,7 +7,7 @@
 | URL / Repository | https://github.com/TaskBeacon/H000131-garden-path-self-paced-reading-task |
 | Short Description | Chinese paired no-所 / early-所 relative-clause moving-window reading |
 | Created By | TaskBeacon |
-| Date Updated | 2026-08-31 |
+| Date Updated | 2026-12-12 |
 | PsyFlow Version | 43e52fb (native); web6a03630, see validation |
 | PsychoPy Version | 2025.2.4 |
 | Modality | behavior; keyboard only |
@@ -58,8 +58,14 @@ A region timeout stops the sentence, skips comprehension, records incomplete rea
 | comprehension_correct | 1 iff completed reading and key matches item key; missing separately flagged |
 | critical_rt_s / spillover_rt_s | One-based region4 / region5; null for fillers/practice or unread region |
 | reading_fast_flag | Any responded region RT below0.1s; raw RT retained |
-| analysis_eligible | Experimental, completed, correct comprehension, no fast region |
+| analysis_eligible | Experimental sentence completed with correct comprehension and seven finite region RTs from 0.1 s through the configured deadline |
+| subject_id and run_mode | Coded ID and launch mode. Native human, qa or sim. Browser human or demo |
+| schedule_seed | Fixed-order practice uses 131031. Each shuffled block uses 131031 + participant ID + zero-based block index |
 | Summary | Eligible per-condition means/counts and ambiguous-minus-early_cued differences; null if a condition absent |
+
+Retain the raw region fields for quality review. The derived reading count excludes missing, negative, nonfinite and over-deadline RTs. A valid key can advance the display even when its time is unusable. Such sentences remain in the comprehension denominator but never enter critical or spillover means. Overall comprehension accuracy includes all main trials, including fillers and zero credit for missing answers or interrupted reading. Practice contributes to neither measure.
+
+The shared browser demo marks rows as synthetic. Exclude demonstrations, simulations and operator tests when analysing participant data. Native human mode rejects the short validation configurations. The archived August validation traces predate these provenance fields.
 
 ## 3. Configuration Summary
 

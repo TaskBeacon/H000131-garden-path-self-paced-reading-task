@@ -60,3 +60,29 @@ describe('T131 canonical and semantic parity',()=>{
   }
  });
 });
+
+describe('reading eligibility and provenance',()=>{
+ it('keeps missing or non-finite RTs out of means even after a correct answer',()=>{
+  for(const rt of [null,NaN,Infinity,-1,10.1]){
+   const row=scoreTrial(items.p01_ambiguous,[.3,.3,.3,rt,.3,.3,.3],true,'f',.2,.1);
+   expect(row).toMatchObject({analysis_eligible:false,reading_region_count:6,critical_rt_s:null,comprehension_correct:1});
+   expect(summarize([{kind:'ambiguous',...row}]).ambiguous).toMatchObject({n:0,critical_rt_s:null});
+  }
+  for(const n of [2,6,8])expect(scoreTrial(items.p01_ambiguous,Array(n).fill(.2),true,'f',.2,.1).analysis_eligible).toBe(false);
+  expect(scoreTrial(items.p01_ambiguous,Array(7).fill(.1),true,'f',.2,.1).analysis_eligible).toBe(true);
+  expect(scoreTrial(items.p01_ambiguous,Array(7).fill(.3),true,'f',.2,.1,.25).analysis_eligible).toBe(false);
+ });
+ it('exports actual seeds for practice and both reading blocks without merging demo and human',()=>{
+  for(const demo of [false,true]){
+   const s=TaskSettings.from_dict(cfg.task_config);s.triggers=cfg.trigger_config;
+   s.add_subinfo({subject_id:999,...(demo?{preview_mode:'demo'}:{})});
+   const rows=buildTrials(s,bank).filter(t=>!t.exclude_from_reduced).map(t=>t.trial_state);
+   expect(s.block_seed).toEqual([132030,132031]);
+   expect(rows).toHaveLength(38);
+   rows.forEach((row,i)=>expect(row).toMatchObject({subject_id:999,run_mode:demo?'demo':'human',synthetic_fixture:demo,
+     schedule_seed:i<2?131031:i<20?132030:132031}));
+   s.practice_ids=['practice1','practice1'];
+   expect(()=>buildTrials(s,bank)).toThrow(/practice/);
+  }
+ });
+});

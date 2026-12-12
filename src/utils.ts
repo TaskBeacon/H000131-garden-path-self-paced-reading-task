@@ -10,12 +10,14 @@ export function windowSpecs(item:Item,settings:TaskSettings):{text:string;pos:[n
  const anchors=item.slot_chars.map(n=>{const width=n*Number(settings.region_char_px),center=left+width/2;left+=width+Number(settings.region_gap_px);return center;});
  return Array.from({length:item.regions.length+1},(_,screen)=>item.regions.map((word,j)=>({text:j===screen-1?word:String(settings.mask_char).repeat(word.length),pos:[anchors[j],0]})));
 }
-export function scoreTrial(item:Item,readingRts:(number|null)[],completed:boolean,response:string|null,questionRt:number|null,minRt:number) {
+export function scoreTrial(item:Item,readingRts:(number|null)[],completed:boolean,response:string|null,questionRt:number|null,minRt:number,deadline=10) {
+ readingRts=readingRts.map(rt=>typeof rt==='number'&&Number.isFinite(rt)&&rt>=0&&rt<=deadline?rt:null);
+ const usable=readingRts.length===item.regions.length&&!readingRts.includes(null);
  const correct=completed&&response===item.correct_key,fast=readingRts.some(rt=>rt!==null&&rt<minRt),experimental=['ambiguous','early_cued'].includes(item.kind);
  return {reading_completed:completed,reading_timeout:!completed,reading_fast_flag:fast,reading_region_count:readingRts.filter(rt=>rt!==null).length,
  comprehension_presented:completed,comprehension_response:response,comprehension_rt_s:questionRt,comprehension_missing:completed&&response===null,comprehension_correct:Number(correct),
- critical_rt_s:item.critical_region?readingRts[item.critical_region-1]:null,spillover_rt_s:item.spillover_region?readingRts[item.spillover_region-1]:null,
- analysis_eligible:experimental&&completed&&correct&&!fast,feedback_id:!completed?'reading_timeout':response===null?'missing':correct?'correct':'incorrect'};
+ critical_rt_s:item.critical_region?readingRts[item.critical_region-1]??null:null,spillover_rt_s:item.spillover_region?readingRts[item.spillover_region-1]??null:null,
+ analysis_eligible:experimental&&completed&&correct&&usable&&!fast,feedback_id:!completed?'reading_timeout':response===null?'missing':correct?'correct':'incorrect'};
 }
 export function summarize(rows:Record<string,unknown>[]) {
  const main=rows.filter(r=>r.kind!=='practice');

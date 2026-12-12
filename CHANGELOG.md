@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## Unreleased — 2026-12-12
+
+### Changed
+- Record subject code, launch mode and actual scheduling seeds.
+- Require all seven in-window region times before including a sentence in primary reading-time means.
+- Label browser demo rows as synthetic.
+
 ## [0.1.0] - 2026-08-31
 
 ### Added

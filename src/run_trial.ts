@@ -2,13 +2,14 @@ import {set_trial_context,type TrialBuilder,type TaskSettings,type StimBank,type
 import {scoreTrial,windowSpecs,type Item} from './utils';
 export function run_trial(trial:TrialBuilder,condition:string,{settings,stimBank}:{settings:TaskSettings;stimBank:StimBank}):TrialBuilder {
  const item=(settings.items as Record<string,Item>)[condition],triggers=settings.triggers as Record<string,number>,space=String(settings.continue_key);
- Object.entries({item_id:condition,pair_id:item.pair_id,kind:item.kind,list_id:Number(settings.subject_id)%2,material_version:settings.material_version,material_pretested:false,sentence:item.regions.join(''),critical_region:item.critical_region,spillover_region:item.spillover_region,synthetic_fixture:Boolean(settings.synthetic_fixture)}).forEach(([k,v])=>trial.setTrialState(k,v));
+ const demo=settings.preview_mode==='demo';
+ Object.entries({subject_id:Number(settings.subject_id),run_mode:demo?'demo':'human',item_id:condition,pair_id:item.pair_id,kind:item.kind,list_id:Number(settings.subject_id)%2,material_version:settings.material_version,material_pretested:false,sentence:item.regions.join(''),critical_region:item.critical_region,spillover_region:item.spillover_region,synthetic_fixture:demo||Boolean(settings.synthetic_fixture)}).forEach(([k,v])=>trial.setTrialState(k,v));
  const screens=windowSpecs(item,settings).map(screen=>screen.map(spec=>stimBank.rebuild('region',spec)));
  const unit=(phase:string,stimuli:Resolvable<StimRef|StimSpec|null>[],keys:string[]=[],duration:number|null=null,regionIndex:number|null=null)=>{
   const u=trial.unit(phase).addStim(...stimuli);set_trial_context(u,{trial_id:trial.trial_id,phase,deadline_s:duration,valid_keys:keys,block_id:trial.block_id,condition_id:condition,stim_id:`${condition}:${phase}`,task_factors:{kind:item.kind,pair_id:item.pair_id,region_index:regionIndex}});return u;
  };
  const completed=(s:TrialSnapshot)=>s.units.region_07?.response===space;
- const score=(s:TrialSnapshot)=>scoreTrial(item,item.regions.map((_,i)=>{const u=s.units[`region_${String(i+1).padStart(2,'0')}`];return u?.response===space&&typeof u.rt==='number'?u.rt:null;}),completed(s),typeof s.units.comprehension?.response==='string'?s.units.comprehension.response:null,typeof s.units.comprehension?.rt==='number'?s.units.comprehension.rt:null,Number(settings.min_reading_rt_s));
+ const score=(s:TrialSnapshot)=>scoreTrial(item,item.regions.map((_,i)=>{const u=s.units[`region_${String(i+1).padStart(2,'0')}`];return u?.response===space&&typeof u.rt==='number'?u.rt:null;}),completed(s),typeof s.units.comprehension?.response==='string'?s.units.comprehension.response:null,typeof s.units.comprehension?.rt==='number'?s.units.comprehension.rt:null,Number(settings.min_reading_rt_s),Number(settings.reading_duration));
  unit('ready',[...screens[0],stimBank.get('ready_hint')],[space]).waitAndContinue({keys:[space]}).to_dict();
  item.regions.forEach((word,i)=>{
   const phase=`region_${String(i+1).padStart(2,'0')}`;
